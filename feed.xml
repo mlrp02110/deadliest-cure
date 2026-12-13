@@ -14,7 +14,7 @@
     <itunes:explicit>false</itunes:explicit>
     <itunes:type>serial</itunes:type>
     <itunes:block>Yes</itunes:block>
-    <lastBuildDate>Sun, 29 Nov 2026 10:52:13 +0000</lastBuildDate>
+    <lastBuildDate>Sun, 13 Dec 2026 00:00:40 +0000</lastBuildDate>
     <item>
       <title>0. The Captain of All These Men of Death</title>
       <description>James Watt's children, the basics of TB, and why a curable disease still kills over a million people a year. Host only. Book chapter: Introduction.</description>
@@ -46,6 +46,17 @@
       <pubDate>Sun, 29 Nov 2026 12:00:00 +0000</pubDate>
       <itunes:episode>2</itunes:episode>
       <itunes:duration>00:15:47</itunes:duration>
+      <itunes:explicit>false</itunes:explicit>
+    </item>
+    <item>
+      <title>3. Lion Mountains</title>
+      <description>Sierra Leone's history, from the slave trade and Freetown's founding to diamonds, civil war and Ebola, with historian Samuel Koroma (fictional). Book chapter: Look at Our Railroads.</description>
+      <itunes:summary>Sierra Leone's history, from the slave trade and Freetown's founding to diamonds, civil war and Ebola, with historian Samuel Koroma (fictional). Book chapter: Look at Our Railroads.</itunes:summary>
+      <enclosure url="https://mlrp02110.github.io/deadliest-cure/episodes/Ep03_Lion_Mountains.mp3" length="11695274" type="audio/mpeg"/>
+      <guid isPermaLink="false">deadliest-cure-ep03</guid>
+      <pubDate>Mon, 30 Nov 2026 12:00:00 +0000</pubDate>
+      <itunes:episode>3</itunes:episode>
+      <itunes:duration>00:16:14</itunes:duration>
       <itunes:explicit>false</itunes:explicit>
     </item>
   </channel>
