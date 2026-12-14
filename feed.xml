@@ -14,7 +14,7 @@
     <itunes:explicit>false</itunes:explicit>
     <itunes:type>serial</itunes:type>
     <itunes:block>Yes</itunes:block>
-    <lastBuildDate>Sun, 13 Dec 2026 23:37:15 +0000</lastBuildDate>
+    <lastBuildDate>Mon, 14 Dec 2026 01:42:29 +0000</lastBuildDate>
     <item>
       <title>0. The Captain of All These Men of Death</title>
       <description>James Watt's children, the basics of TB, and why a curable disease still kills over a million people a year. Host only. Book chapter: Introduction.</description>
@@ -22,6 +22,7 @@
       <enclosure url="https://mlrp02110.github.io/deadliest-cure/episodes/Ep00_The_Captain_of_All_These_Men_of_Death.mp3" length="9053354" type="audio/mpeg"/>
       <guid isPermaLink="false">deadliest-cure-ep00</guid>
       <pubDate>Fri, 27 Nov 2026 12:00:00 +0000</pubDate>
+      <itunes:episodeType>full</itunes:episodeType>
       <itunes:episode>0</itunes:episode>
       <itunes:duration>00:12:34</itunes:duration>
       <itunes:explicit>false</itunes:explicit>
@@ -33,6 +34,7 @@
       <enclosure url="https://mlrp02110.github.io/deadliest-cure/episodes/Ep01_The_Ward_by_the_Sea.mp3" length="10480580" type="audio/mpeg"/>
       <guid isPermaLink="false">deadliest-cure-ep01</guid>
       <pubDate>Sat, 28 Nov 2026 12:00:00 +0000</pubDate>
+      <itunes:episodeType>full</itunes:episodeType>
       <itunes:episode>1</itunes:episode>
       <itunes:duration>00:14:33</itunes:duration>
       <itunes:explicit>false</itunes:explicit>
@@ -44,6 +46,7 @@
       <enclosure url="https://mlrp02110.github.io/deadliest-cure/episodes/Ep02_Lungers_Hats_and_a_Pistol_in_Sarajevo.mp3" length="11369893" type="audio/mpeg"/>
       <guid isPermaLink="false">deadliest-cure-ep02</guid>
       <pubDate>Sun, 29 Nov 2026 12:00:00 +0000</pubDate>
+      <itunes:episodeType>full</itunes:episodeType>
       <itunes:episode>2</itunes:episode>
       <itunes:duration>00:15:47</itunes:duration>
       <itunes:explicit>false</itunes:explicit>
@@ -55,6 +58,7 @@
       <enclosure url="https://mlrp02110.github.io/deadliest-cure/episodes/Ep03_Lion_Mountains.mp3" length="11695274" type="audio/mpeg"/>
       <guid isPermaLink="false">deadliest-cure-ep03</guid>
       <pubDate>Mon, 30 Nov 2026 12:00:00 +0000</pubDate>
+      <itunes:episodeType>full</itunes:episodeType>
       <itunes:episode>3</itunes:episode>
       <itunes:duration>00:16:14</itunes:duration>
       <itunes:explicit>false</itunes:explicit>
@@ -66,6 +70,7 @@
       <enclosure url="https://mlrp02110.github.io/deadliest-cure/episodes/Ep04_The_Oldest_Companion.mp3" length="11746683" type="audio/mpeg"/>
       <guid isPermaLink="false">deadliest-cure-ep04</guid>
       <pubDate>Tue, 01 Dec 2026 12:00:00 +0000</pubDate>
+      <itunes:episodeType>full</itunes:episodeType>
       <itunes:episode>4</itunes:episode>
       <itunes:duration>00:16:18</itunes:duration>
       <itunes:explicit>false</itunes:explicit>
@@ -77,6 +82,7 @@
       <enclosure url="https://mlrp02110.github.io/deadliest-cure/episodes/Ep05_The_Missing_Millions.mp3" length="9694399" type="audio/mpeg"/>
       <guid isPermaLink="false">deadliest-cure-ep05</guid>
       <pubDate>Wed, 02 Dec 2026 12:00:00 +0000</pubDate>
+      <itunes:episodeType>full</itunes:episodeType>
       <itunes:episode>5</itunes:episode>
       <itunes:duration>00:13:27</itunes:duration>
       <itunes:explicit>false</itunes:explicit>
@@ -88,8 +94,21 @@
       <enclosure url="https://mlrp02110.github.io/deadliest-cure/episodes/Ep06_The_Cuckoo_That_Coughs_Blood.mp3" length="12290552" type="audio/mpeg"/>
       <guid isPermaLink="false">deadliest-cure-ep06</guid>
       <pubDate>Thu, 03 Dec 2026 12:00:00 +0000</pubDate>
+      <itunes:episodeType>full</itunes:episodeType>
       <itunes:episode>6</itunes:episode>
       <itunes:duration>00:17:04</itunes:duration>
+      <itunes:explicit>false</itunes:explicit>
+    </item>
+    <item>
+      <title>90. Bonus: Voice Comparison</title>
+      <description>The same two-minute exchange between two new hosts, rendered four ways: Kokoro, Google Gemini 2.5 Flash, Gemini 3.8 Flash and ElevenLabs Eleven v4.</description>
+      <itunes:summary>The same two-minute exchange between two new hosts, rendered four ways: Kokoro, Google Gemini 2.5 Flash, Gemini 3.8 Flash and ElevenLabs Eleven v4.</itunes:summary>
+      <enclosure url="https://mlrp02110.github.io/deadliest-cure/episodes/Bonus_Voice_Comparison.mp3" length="6134327" type="audio/mpeg"/>
+      <guid isPermaLink="false">deadliest-cure-ep90</guid>
+      <pubDate>Mon, 14 Dec 2026 01:00:00 +0000</pubDate>
+      <itunes:episodeType>bonus</itunes:episodeType>
+      <itunes:episode>90</itunes:episode>
+      <itunes:duration>00:08:31</itunes:duration>
       <itunes:explicit>false</itunes:explicit>
     </item>
   </channel>
