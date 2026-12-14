@@ -14,7 +14,7 @@
     <itunes:explicit>false</itunes:explicit>
     <itunes:type>serial</itunes:type>
     <itunes:block>Yes</itunes:block>
-    <lastBuildDate>Mon, 14 Dec 2026 02:06:23 +0000</lastBuildDate>
+    <lastBuildDate>Mon, 14 Dec 2026 02:42:18 +0000</lastBuildDate>
     <item>
       <title>0. The Captain of All These Men of Death</title>
       <description>James Watt's children, the basics of TB, and why a curable disease still kills over a million people a year. Host only. Book chapter: Introduction.</description>
@@ -109,6 +109,18 @@
       <itunes:episodeType>bonus</itunes:episodeType>
       <itunes:episode>7</itunes:episode>
       <itunes:duration>00:13:57</itunes:duration>
+      <itunes:explicit>false</itunes:explicit>
+    </item>
+    <item>
+      <title>8. The Evening of March 24th</title>
+      <description>Robert Koch's 1882 lecture revealing the tuberculosis bacterium: anthrax, agar and the Petri dish, staining the invisible, Koch's postulates and the rivalry with Pasteur, with historian of microbiology Dr. Matthias Weber (fictional). Audio test: occasional cross-talk, room tone and background sounds. Book chapter: The Bacillus.</description>
+      <itunes:summary>Robert Koch's 1882 lecture revealing the tuberculosis bacterium: anthrax, agar and the Petri dish, staining the invisible, Koch's postulates and the rivalry with Pasteur, with historian of microbiology Dr. Matthias Weber (fictional). Audio test: occasional cross-talk, room tone and background sounds. Book chapter: The Bacillus.</itunes:summary>
+      <enclosure url="https://mlrp02110.github.io/deadliest-cure/episodes/Ep08_The_Evening_of_March_24th.mp3" length="12099336" type="audio/mpeg"/>
+      <guid isPermaLink="false">deadliest-cure-ep08</guid>
+      <pubDate>Mon, 14 Dec 2026 03:00:00 +0000</pubDate>
+      <itunes:episodeType>bonus</itunes:episodeType>
+      <itunes:episode>8</itunes:episode>
+      <itunes:duration>00:16:48</itunes:duration>
       <itunes:explicit>false</itunes:explicit>
     </item>
     <item>
